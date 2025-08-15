@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USIU-A Event Booking Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="usiu-logo.png" alt="USIU-A Logo" class="usiu-logo">
+        </div>
+        <h1 class="dashboard-title">Event Booking Dashboard</h1>
+    </header>
+
+    <main class="container">
+        <section class="events-list-section">
+            <h2>Upcoming Events</h2>
+            <div class="table-container">
+                <table id="events-table">
+                    <thead>
+                        <tr>
+                            <th>Event Name</th>
+                            <th>Date</th>
+                            <th>Venue</th>
+                            <th>Slots Available</th>
+                            <th>Register</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-event="Innovation Summit">
+                            <td>Innovation Summit</td>
+                            <td>Oct 20, 2025</td>
+                            <td>Freida Brown Hall</td>
+                            <td class="slots">50</td>
+                            <td><button class="register-btn">Register</button></td>
+                        </tr>
+                        <tr data-event="Art Exhibition">
+                            <td>Art Exhibition</td>
+                            <td>Nov 7, 2025</td>
+                            <td>Student Center</td>
+                            <td class="slots">120</td>
+                            <td><button class="register-btn">Register</button></td>
+                        </tr>
+                        <tr data-event="Tech Workshop">
+                            <td>Tech Workshop</td>
+                            <td>Nov 15, 2025</td>
+                            <td>Block C, Lab 3</td>
+                            <td class="slots">80</td>
+                            <td><button class="register-btn">Register</button></td>
+                        </tr>
+                        <tr data-event="Robotics Challenge">
+                            <td>Robotics Challenge</td>
+                            <td>Nov 28, 2025</td>
+                            <td>USIU-A Grounds</td>
+                            <td class="slots">80</td>
+                            <td><button class="register-btn">Register</button></td>
+                        </tr>
+                        <tr data-event="Student Gala">
+                            <td>Student Gala</td>
+                            <td>Dec 10, 2025</td>
+                            <td>Auditorium</td>
+                            <td class="slots">200</td>
+                            <td><button class="register-btn">Register</button></td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <p id="registration-message" class="message"></p>
+
+            <tr>    
+            <button id="clear-data-btn">Clear All Stored Data</button>  
+         </tr>
+
+        </section>
+
+        
+
+        <section class="registration-form-section">
+            <h2>Online Registration</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-id">Student ID</label>
+                    <input type="text" id="student-id" name="student-id" pattern="\d{6}" title=" Provide a valid student-ID" required>
+                </div>
+                <div class="form-group">
+                    <label for="event-select">Select Event</label>
+                    <select id="event-select" name="event" required>
+                        <option value="">--Select an event--</option>
+                        <option value="Innovation Summit">Innovation Summit</option>
+                        <option value="Art Exhibition">Art Exhibition</option>
+                        <option value="Tech Workshop">Tech Workshop</option>
+                        <option value="Robotics Challenge">Robotics Challenge</option>
+                        <option value="Student Gala">Student Gala</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Submit Registration</button>
+            </form>
+            <p id="confirmation-message" class="message"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 USIU-A. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
